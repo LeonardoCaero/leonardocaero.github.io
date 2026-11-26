@@ -94,7 +94,8 @@
 @keyframes fade-in { from { opacity: 0; } }
 @keyframes sheet-in { from { transform: translateY(100%); } }
 
-:root { scrollbar-color: rgb(255 255 255 / 0.14) transparent; scrollbar-gutter: stable; }
+:root { scrollbar-color: rgb(255 255 255 / 0.14) transparent; }
+@media (width < 80rem) { :root { scrollbar-gutter: stable; } }
 :root:has([data-sheet]) { overflow: hidden; }
 
 /* page swaps are instant; motion runs on the live DOM so it looks identical during and after */
